@@ -387,13 +387,15 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
-  align-items: stretch;
+  align-items: flex-start;
+  padding-inline: 0.5rem;
+  box-sizing: border-box;
   width: 240px;
 }
 
 .repo-release-note {
   margin: 0;
-  padding: 0 0.5rem;
+  padding: 0;
   font-size: 0.8rem;
   line-height: 1.35;
   color: rgba(246, 240, 218, 0.72);
@@ -435,14 +437,12 @@ body {
   box-sizing: border-box;
   width: var(--repo-panel-width);
   max-width: 100%;
-  align-self: center;
 }
 
 .repo-link-zapstore {
   box-sizing: border-box;
   width: var(--repo-panel-width);
   max-width: 100%;
-  align-self: center;
   padding: 0.2rem;
   justify-content: center;
 }
@@ -454,7 +454,6 @@ body {
   align-items: center;
   width: var(--repo-panel-width);
   max-width: 100%;
-  align-self: center;
   padding: 0.2rem;
   border: 1px solid rgba(247, 147, 26, 0.38);
   border-radius: 10px;
@@ -479,7 +478,7 @@ body {
 
 .repo-related-section {
   margin: 0;
-  padding: 0 0.5rem;
+  padding: 0;
 }
 
 .repo-related-heading {
