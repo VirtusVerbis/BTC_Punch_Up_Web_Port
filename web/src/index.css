@@ -379,6 +379,7 @@ body {
 }
 
 .repo-links-panel {
+  --repo-panel-width: calc(190px + 0.4rem);
   position: absolute;
   left: calc(100% + 1rem);
   top: 50%;
@@ -430,9 +431,16 @@ body {
   flex-shrink: 0;
 }
 
+.repo-link:not(.repo-link-zapstore) {
+  box-sizing: border-box;
+  width: var(--repo-panel-width);
+  max-width: 100%;
+  align-self: center;
+}
+
 .repo-link-zapstore {
   box-sizing: border-box;
-  width: calc(190px + 0.4rem);
+  width: var(--repo-panel-width);
   max-width: 100%;
   align-self: center;
   padding: 0.2rem;
@@ -444,7 +452,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: calc(190px + 0.4rem);
+  width: var(--repo-panel-width);
   max-width: 100%;
   align-self: center;
   padding: 0.2rem;
